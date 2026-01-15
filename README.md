@@ -1,22 +1,48 @@
-📊 Dashboard de Vendas Xbox
-🎯 Entendendo o Desafio
-O objetivo deste desafio é criar um dashboard de vendas no Excel, com foco na organização e visualização de dados.
-A proposta é transformar dados brutos em informações visuais claras e úteis, permitindo uma análise eficaz do desempenho de vendas e apoiando a tomada de decisões baseadas em dados.
-🚀 O que foi feito
-- Criação de um dashboard interativo no Excel.
-- Utilização de gráficos dinâmicos, tabelas dinâmicas e segmentações de dados.
-- Estruturação dos dados para facilitar a análise de vendas por produto, região e período.
-📂 Estrutura do Repositório
-- Base_Projeto3.xlsx → Arquivo com a base de dados bruta utilizada no desafio.
-- Desafio_03_Criando_um_Dashboard_de_Vendas_do_Xbox_com_Excel.xlsx → Arquivo Excel com o dashboard concluído.
-- README.md → Documentação explicando o projeto, os dados utilizados e instruções para reprodução.
-🛠️ Ferramentas Utilizadas
-- Microsoft Excel (versão 2016 ou superior recomendada)
-- Power Query (para tratamento e limpeza dos dados)
-- Design de Dashboard (uso de cores, ícones e layout amigável)
-📈 Funcionalidades da Dashboard
-- Visualização de vendas por região
-- Identificação dos produtos mais vendidos
-- Evolução da receita ao longo do tempo
-- Filtros interativos para explorar os dados
-- Indicadores de desempenho (KPIs)
+# 📊 Dashboard de Vendas do Xbox – Excel
+
+## 📌 Sobre o Projeto
+Este projeto foi desenvolvido como parte de um desafio prático com o objetivo de criar um **dashboard de vendas no Excel**, focado na **organização, análise e visualização de dados**.
+
+A proposta do desafio é transformar **dados brutos** em **informações visuais claras e objetivas**, facilitando a análise do desempenho de vendas e apoiando a **tomada de decisões baseadas em dados**.
+
+---
+
+## 🎯 Entendendo o Desafio
+O desafio consiste em desenvolver um **dashboard de vendas do Xbox**, utilizando exclusivamente o **Microsoft Excel**, aplicando boas práticas de análise e visualização de dados.
+
+### Objetivo principal
+- Criar um dashboard interativo e visualmente organizado
+- Facilitar a interpretação dos dados de vendas
+- Permitir análises rápidas e eficientes
+
+---
+
+## 🧠 O que foi desenvolvido
+- 📈 Dashboard de vendas consolidado
+- 📊 Gráficos dinâmicos para análise de desempenho
+- 📅 Análise temporal de vendas
+- 🎮 Indicadores relacionados ao produto Xbox
+- 📋 Organização e tratamento dos dados de origem
+- 🎯 Visual limpo, intuitivo e orientado à análise
+
+---
+
+## 🛠️ Ferramentas Utilizadas
+- **Microsoft Excel**
+  - Tabelas
+  - Gráficos
+  - Segmentação de dados
+  - Fórmulas
+  - Organização e tratamento de dados
+
+---
+
+## 📂 Estrutura do Repositório
+```text
+📁 dashboard-vendas-xbox-excel
+│
+├── 📄 README.md
+├── 📊 Base_Projeto3.xlsx
+├── 📊 Desafio_03_Criando_um_Dashboard_de_Vendas_do_Xbox_com_Excel.xlsx
+└── 📁 images (opcional)
+    └── dashboard-preview.png
